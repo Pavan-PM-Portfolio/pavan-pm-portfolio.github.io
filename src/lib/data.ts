@@ -37,7 +37,7 @@ export const telemetry = [
   { code: "T-01", value: 7, prefix: "", suffix: "", unit: "YRS", label: "Product + Business" },
   { code: "T-02", value: 1, prefix: "₹", suffix: "Cr+", unit: "MoM", label: "Monthly Category Revenue" },
   { code: "T-03", value: 30, prefix: "₹", suffix: "L+", unit: "MoM", label: "Reactivation / Month" },
-  { code: "T-04", value: 196, prefix: "", suffix: "K", unit: "ROWS", label: "CRM Row Reconciliation" },
+  { code: "T-04", value: 196, prefix: "", suffix: "K", unit: "RECORDS", label: "CRM Record Reconciliation" },
   { code: "T-05", value: 15, prefix: "", suffix: "", unit: "PPL", label: "Team Members Led" },
 ] as const;
 
@@ -110,8 +110,8 @@ export const products: Product[] = [
     thesis: "Enterprise workflow + case management",
     capabilities: [
       "Ticketing hub",
-      "Lifecycle stages",
-      "Routing",
+      "Epics and sprints",
+      "QA and deployment tracking",
       "SSO",
       "Role-based access",
       "Row-level security",
@@ -201,7 +201,7 @@ export const experience: Experience[] = [
     metrics: [
       "₹1Cr+ MoM",
       "₹30L+ MoM reactivation",
-      "85% net profit",
+      "85% reactivation net profit",
       "Zero marketing spend",
       "15-member team",
       "4 programs launched",
@@ -216,7 +216,7 @@ export const experience: Experience[] = [
       "EHS Workforce",
       "Chat IQ",
       "Zoho CRM",
-      "196K-row reconciliation",
+      "196K-record reconciliation",
       "73,920 deal links resolved",
       "Power BI",
       "Pulse",
@@ -239,7 +239,7 @@ export const experience: Experience[] = [
 export const impact = [
   { value: "₹1Cr+", label: "Monthly category revenue" },
   { value: "₹30L+", label: "Monthly reactivation category" },
-  { value: "85%", label: "Net profit" },
+  { value: "85%", label: "Reactivation net profit" },
   { value: "₹0", label: "Marketing spend" },
   { value: "15", label: "Team members" },
   { value: "4", label: "Masters programs launched" },
