@@ -1,6 +1,6 @@
 /**
  * Single source of truth for every fact shown on the site.
- * Everything here comes from Pavan Kumar SG's résumé (eBay PM / ATS version).
+ * Everything here comes from Pavan Kumar SG's résumé (December 2026 version).
  * Do not add projects, metrics, links or credentials that are not on the résumé.
  */
 
@@ -34,11 +34,11 @@ export const navItems = [
 export type NavId = (typeof navItems)[number]["id"];
 
 export const telemetry = [
-  { code: "T-01", value: 8, prefix: "", suffix: "+", unit: "YRS", label: "Product + Business" },
+  { code: "T-01", value: 7, prefix: "", suffix: "", unit: "YRS", label: "Product + Business" },
   { code: "T-02", value: 1, prefix: "₹", suffix: "Cr+", unit: "MoM", label: "Monthly Category Revenue" },
-  { code: "T-03", value: 40, prefix: "₹", suffix: "L+", unit: "MoM", label: "Reactivation / Month" },
+  { code: "T-03", value: 30, prefix: "₹", suffix: "L+", unit: "MoM", label: "Reactivation / Month" },
   { code: "T-04", value: 196, prefix: "", suffix: "K", unit: "ROWS", label: "CRM Row Reconciliation" },
-  { code: "T-05", value: 15, prefix: "", suffix: "+", unit: "PPL", label: "Team Members Led" },
+  { code: "T-05", value: 15, prefix: "", suffix: "", unit: "PPL", label: "Team Members Led" },
 ] as const;
 
 export const aboutPanel = [
@@ -53,18 +53,18 @@ export const domains = ["Product", "Data", "CRM", "Workflow", "Business", "AI"] 
 export const progression = [
   { step: "01", label: "Contact-centre floor", note: "Cases worked end to end" },
   { step: "02", label: "Business ownership", note: "Category P&L at Edureka" },
-  { step: "03", label: "Product strategy", note: "Growth advisory" },
-  { step: "04", label: "Product / system building", note: "Workflow, CRM, AI" },
+  { step: "03", label: "Product management", note: "CRM and internal platforms at EduHubSpot" },
+  { step: "04", label: "Product / system building", note: "Custom CRM and LMS for edBuddy Pro" },
 ] as const;
 
 /** Section 34 — the core differentiator, oldest → newest. */
 export const trajectory = [
   { name: "Concentrix", tag: "Case management from the agent's side" },
   { name: "Edureka", tag: "P&L + GTM + revenue ownership" },
-  { name: "edBuddy Pro", tag: "Business digital transformation" },
   { name: "Chat IQ", tag: "Internal operations + CRM integration" },
   { name: "EHS Workforce", tag: "Enterprise workflow + case management" },
   { name: "Taskora", tag: "Solo product building" },
+  { name: "edBuddy Pro", tag: "Custom CRM + learning platform" },
 ] as const;
 
 export type Product = {
@@ -143,7 +143,7 @@ export const products: Product[] = [
       "Finance",
       "Operations boards",
       "Internal system of record",
-      "AI-powered LMS in build",
+      "LMS with single sign-on",
     ],
   },
 ];
@@ -185,37 +185,30 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    period: "2018 — 2019",
+    period: "Jun 2018 — Aug 2019",
     company: "Concentrix",
-    title: "Technical Services Specialist",
+    title: "Operations Representative",
     tags: ["operations"],
     summary:
       "Worked cases inside a contact centre and handled customer issues end to end through a case-management system.",
   },
   {
-    period: "2019 — 2025",
+    period: "Oct 2019 — Feb 2025",
     company: "Edureka",
-    title: "Business Manager / Category, Operations & P&L",
+    title: "Business Manager - Product & Category Growth",
     tags: ["business", "operations"],
-    progression: ["Inside Sales Manager", "Senior Team Lead", "Associate Business Manager", "Business Manager"],
+    progression: ["Inside Sales Manager", "Team Lead", "Associate Business Manager", "Business Manager"],
     metrics: [
       "₹1Cr+ MoM",
-      "₹5Cr+ lifetime",
-      "₹40L+ MoM reactivation",
+      "₹30L+ MoM reactivation",
       "85% net profit",
       "Zero marketing spend",
-      "15+ team members",
+      "15-member team",
+      "4 programs launched",
     ],
   },
   {
-    period: "2025",
-    company: "Institute of Product Leadership",
-    title: "Manager — Sr. Business Consultant",
-    tags: ["product", "business"],
-    summary: "Product strategy and growth advisory.",
-  },
-  {
-    period: "2025 — Present",
+    period: "Aug 2025 — Oct 2026",
     company: "EduHubSpot",
     title: "Product Manager",
     tags: ["product", "operations"],
@@ -233,15 +226,23 @@ export const experience: Experience[] = [
       "Microsoft 365 migration",
     ],
   },
+  {
+    period: "Oct 2026 — Present",
+    company: "edBuddy Pro",
+    title: "Product & Technology Consultant (Contract)",
+    tags: ["product", "operations"],
+    summary: "Contract engagement to own the product and the full tech stack for an ed-tech business.",
+    highlights: ["Custom CRM", "Course website", "Razorpay checkout", "LMS integration", "Single sign-on", "Finance and operations boards"],
+  },
 ];
 
 export const impact = [
   { value: "₹1Cr+", label: "Monthly category revenue" },
-  { value: "₹5Cr+", label: "Lifetime revenue" },
-  { value: "₹40L+", label: "Monthly reactivation category" },
+  { value: "₹30L+", label: "Monthly reactivation category" },
   { value: "85%", label: "Net profit" },
   { value: "₹0", label: "Marketing spend" },
-  { value: "15+", label: "Team members" },
+  { value: "15", label: "Team members" },
+  { value: "4", label: "Masters programs launched" },
 ] as const;
 
 export const education = [
