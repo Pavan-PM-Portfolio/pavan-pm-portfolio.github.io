@@ -41,7 +41,7 @@ export default function Experience() {
               to the build.
             </>
           }
-          kicker="Contact-centre floor → business ownership → product strategy → product and system building."
+          kicker="Contact-centre floor → business ownership → product management → product and system building."
         />
 
         <LayoutGroup>
